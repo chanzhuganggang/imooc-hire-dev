@@ -1,0 +1,42 @@
+{
+  "groups": [
+    {
+      "name": "zookeeper.curator",
+      "type": "com.imooc.curator.CuratorConfig",
+      "sourceType": "com.imooc.curator.CuratorConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "zookeeper.curator.connection-timeout-ms",
+      "type": "java.lang.Integer",
+      "sourceType": "com.imooc.curator.CuratorConfig"
+    },
+    {
+      "name": "zookeeper.curator.host",
+      "type": "java.lang.String",
+      "sourceType": "com.imooc.curator.CuratorConfig"
+    },
+    {
+      "name": "zookeeper.curator.max-retries",
+      "type": "java.lang.Integer",
+      "sourceType": "com.imooc.curator.CuratorConfig"
+    },
+    {
+      "name": "zookeeper.curator.namespace",
+      "type": "java.lang.String",
+      "sourceType": "com.imooc.curator.CuratorConfig"
+    },
+    {
+      "name": "zookeeper.curator.session-timeout-ms",
+      "type": "java.lang.Integer",
+      "sourceType": "com.imooc.curator.CuratorConfig"
+    },
+    {
+      "name": "zookeeper.curator.sleep-ms-between-retry",
+      "type": "java.lang.Integer",
+      "sourceType": "com.imooc.curator.CuratorConfig"
+    }
+  ],
+  "hints": []
+}

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="server-resource-4001" />
+        <module name="chat-server-875" />
+        <module name="service-work-3001" />
+        <module name="rabbit-consumer" />
+        <module name="service-company-6001" />
+        <module name="hire-pojo" />
+        <module name="hire-common" />
+        <module name="rabbit-producer" />
+        <module name="hire-api" />
+        <module name="payment-center-9060" />
+        <module name="auth-service-8111" />
+        <module name="service-file-5001" />
+        <module name="service-user-7001" />
+        <module name="gateway-8000" />
+        <module name="service-es-2001" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="service-user" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="auth-service-8111" options="-parameters" />
+      <module name="chat-server-875" options="-parameters" />
+      <module name="gateway-8000" options="-parameters" />
+      <module name="hire-api" options="-parameters" />
+      <module name="hire-common" options="-parameters" />
+      <module name="hire-pojo" options="-parameters" />
+      <module name="imooc-hire-dev" options="-parameters" />
+      <module name="payment-center-9060" options="-parameters" />
+      <module name="rabbit-consumer" options="-parameters" />
+      <module name="rabbit-producer" options="-parameters" />
+      <module name="server-resource-4001" options="-parameters" />
+      <module name="service-company-6001" options="-parameters" />
+      <module name="service-es-2001" options="-parameters" />
+      <module name="service-file-5001" options="-parameters" />
+      <module name="service-user-7001" options="-parameters" />
+      <module name="service-work-3001" options="-parameters" />
+    </option>
+  </component>
+</project>

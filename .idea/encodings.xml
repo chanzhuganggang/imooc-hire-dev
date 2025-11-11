@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/auth-service-8111" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/auth-service-8111/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/chat-server-875" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/chat-server-875/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/gateway-8000" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/gateway-8000/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hire-api" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hire-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hire-common" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hire-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hire-pojo" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hire-pojo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/payment-center-9060" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/payment-center-9060/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rabbit-consumer" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rabbit-consumer/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rabbit-producer" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rabbit-producer/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/server-resource-4001" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/server-resource-4001/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-company-6001" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-company-6001/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-es-2001" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-es-2001/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-file-5001" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-file-5001/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-user-7001" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-user-7001/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-work-3001" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/service-work-3001/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

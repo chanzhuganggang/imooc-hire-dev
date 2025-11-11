@@ -1,0 +1,57 @@
+{
+  "groups": [
+    {
+      "name": "wxpay",
+      "type": "com.imooc.resource.WXPayResource",
+      "sourceType": "com.imooc.resource.WXPayResource"
+    }
+  ],
+  "properties": [
+    {
+      "name": "wxpay.app-id",
+      "type": "java.lang.String",
+      "sourceType": "com.imooc.resource.WXPayResource"
+    },
+    {
+      "name": "wxpay.merchant-id",
+      "type": "java.lang.String",
+      "sourceType": "com.imooc.resource.WXPayResource"
+    },
+    {
+      "name": "wxpay.notify-url",
+      "type": "java.lang.String",
+      "sourceType": "com.imooc.resource.WXPayResource"
+    },
+    {
+      "name": "wxpay.place-order-url",
+      "type": "java.lang.String",
+      "sourceType": "com.imooc.resource.WXPayResource"
+    },
+    {
+      "name": "wxpay.qrcode-expire",
+      "type": "java.lang.Long",
+      "sourceType": "com.imooc.resource.WXPayResource"
+    },
+    {
+      "name": "wxpay.qrcode-key",
+      "type": "java.lang.String",
+      "sourceType": "com.imooc.resource.WXPayResource"
+    },
+    {
+      "name": "wxpay.secrect-key",
+      "type": "java.lang.String",
+      "sourceType": "com.imooc.resource.WXPayResource"
+    },
+    {
+      "name": "wxpay.spbill-create-ip",
+      "type": "java.lang.String",
+      "sourceType": "com.imooc.resource.WXPayResource"
+    },
+    {
+      "name": "wxpay.trade-type",
+      "type": "java.lang.String",
+      "sourceType": "com.imooc.resource.WXPayResource"
+    }
+  ],
+  "hints": []
+}
